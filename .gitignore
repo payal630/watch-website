@@ -1,0 +1,7 @@
+# Environment/OS files
+.DS_Store
+Thumbs.db
+
+# Dev server logs/configs
+*.log
+server.js
